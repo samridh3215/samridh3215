@@ -29,19 +29,19 @@
 > [**issues**](https://github.com/issues?q=is%3Aissue+author%3Asamridh3215+-user%3Asamridh3215)
 
 <!--CONTRIBUTIONS:START-->
-- **[acmpesuecc/Hacknight4.0-Leaderboard](https://github.com/acmpesuecc/Hacknight4.0-Leaderboard)**
+- **[acmpesuecc/Hacknight4.0-Leaderboard](https://github.com/acmpesuecc/Hacknight4.0-Leaderboard)** ⭐ 0
   - 🟣 merged · [added a new button and changed the table styling](https://github.com/acmpesuecc/Hacknight4.0-Leaderboard/pull/14)
   - 🟣 merged · [changed styling](https://github.com/acmpesuecc/Hacknight4.0-Leaderboard/pull/20)
-- **[couchbase/docker](https://github.com/couchbase/docker)**
+- **[couchbase/docker](https://github.com/couchbase/docker)** ⭐ 153
   - 🟣 merged · [CBD-6979: Stop couchbase user owning runit service files](https://github.com/couchbase/docker/pull/257)
   - 🟢 open · [CBD-6651: Build Couchbase Server images on Docker Hardened Images](https://github.com/couchbase/docker/pull/258)
-- **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)**
+- **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** ⭐ 1.1k
   - 🟣 merged · [Add universalMods (Development & Workflow)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/719)
-- **[stablyai/orca](https://github.com/stablyai/orca)**
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 160.7k
   - 🟣 merged · [fix(integrations): don't read a slow gh/glab auth check as signed out, and re-ask on reopen](https://github.com/stablyai/orca/pull/58296)
-- **[XiaoxinHe/Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM)**
+- **[XiaoxinHe/Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM)** ⭐ 2.5k
   - 🟣 merged · [Update README.md](https://github.com/XiaoxinHe/Awesome-Graph-LLM/pull/17)
-- **[duxlabs-dev/dux-plugins](https://github.com/duxlabs-dev/dux-plugins)**
+- **[duxlabs-dev/dux-plugins](https://github.com/duxlabs-dev/dux-plugins)** ⭐ 101
   - 🟢 open · [notepad-module: fix preview never rendering (pass chroma input as args)](https://github.com/duxlabs-dev/dux-plugins/pull/106)
 
 **Issues reported**
