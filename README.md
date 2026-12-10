@@ -35,9 +35,9 @@
 - **[couchbase/docker](https://github.com/couchbase/docker)** ⭐ 153
   - 🟣 merged · [CBD-6979: Stop couchbase user owning runit service files](https://github.com/couchbase/docker/pull/257)
   - 🟢 open · [CBD-6651: Build Couchbase Server images on Docker Hardened Images](https://github.com/couchbase/docker/pull/258)
-- **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** ⭐ 1.1k
+- **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** ⭐ 1.2k
   - 🟣 merged · [Add universalMods (Development & Workflow)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/719)
-- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 169.6k
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 172.5k
   - 🟣 merged · [fix(integrations): don't read a slow gh/glab auth check as signed out, and re-ask on reopen](https://github.com/stablyai/orca/pull/58296)
 - **[XiaoxinHe/Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM)** ⭐ 2.5k
   - 🟣 merged · [Update README.md](https://github.com/XiaoxinHe/Awesome-Graph-LLM/pull/17)
