@@ -37,7 +37,7 @@
   - 🟢 open · [CBD-6651: Build Couchbase Server images on Docker Hardened Images](https://github.com/couchbase/docker/pull/258)
 - **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** ⭐ 1.1k
   - 🟣 merged · [Add universalMods (Development & Workflow)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/719)
-- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 167.9k
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 169.6k
   - 🟣 merged · [fix(integrations): don't read a slow gh/glab auth check as signed out, and re-ask on reopen](https://github.com/stablyai/orca/pull/58296)
 - **[XiaoxinHe/Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM)** ⭐ 2.5k
   - 🟣 merged · [Update README.md](https://github.com/XiaoxinHe/Awesome-Graph-LLM/pull/17)
