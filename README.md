@@ -35,18 +35,18 @@
 - **[couchbase/docker](https://github.com/couchbase/docker)** ⭐ 153
   - 🟣 merged · [CBD-6979: Stop couchbase user owning runit service files](https://github.com/couchbase/docker/pull/257)
   - 🟢 open · [CBD-6651: Build Couchbase Server images on Docker Hardened Images](https://github.com/couchbase/docker/pull/258)
+- **[duxlabs-dev/dux-plugins](https://github.com/duxlabs-dev/dux-plugins)** ⭐ 101
+  - 🟣 merged · [notepad-module: fix preview never rendering (pass chroma input as args)](https://github.com/duxlabs-dev/dux-plugins/pull/106)
 - **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** ⭐ 1.2k
   - 🟣 merged · [Add universalMods (Development & Workflow)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/719)
-- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 178.0k
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 179.4k
   - 🟣 merged · [fix(integrations): don't read a slow gh/glab auth check as signed out, and re-ask on reopen](https://github.com/stablyai/orca/pull/58296)
 - **[XiaoxinHe/Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM)** ⭐ 2.5k
   - 🟣 merged · [Update README.md](https://github.com/XiaoxinHe/Awesome-Graph-LLM/pull/17)
-- **[duxlabs-dev/dux-plugins](https://github.com/duxlabs-dev/dux-plugins)** ⭐ 101
-  - 🟢 open · [notepad-module: fix preview never rendering (pass chroma input as args)](https://github.com/duxlabs-dev/dux-plugins/pull/106)
 
 **Issues reported**
 
-- 🟢 [duxlabs-dev/dux-plugins#105](https://github.com/duxlabs-dev/dux-plugins/issues/105) · DankNotepadModule: preview never renders (Process.environment assignment fails)
+- ✅ [duxlabs-dev/dux-plugins#105](https://github.com/duxlabs-dev/dux-plugins/issues/105) · DankNotepadModule: preview never renders (Process.environment assignment fails)
 - ✅ [stablyai/orca#57587](https://github.com/stablyai/orca/issues/57587) · [Bug]: Mobile pairing over Tailscale (LAN mode): WebSocket closes with 1006, nothing logged on desktop (Linux, Android 0.0.73 Play Store, v1.4.291)
 - ✅ [stablyai/orca#57642](https://github.com/stablyai/orca/issues/57642) · [Bug]: Mobile pairing: no QR generated with Orca Relay when signed out (relay_signed_out), UI shows Relay "Available"
 - ✅ [stablyai/orca#58295](https://github.com/stablyai/orca/issues/58295) · [Bug]: GitHub shows as not authenticated when gh auth status is slow, or after signing in outside Orca
