@@ -35,11 +35,11 @@
 - **[couchbase/docker](https://github.com/couchbase/docker)** ⭐ 153
   - 🟣 merged · [CBD-6979: Stop couchbase user owning runit service files](https://github.com/couchbase/docker/pull/257)
   - 🟢 open · [CBD-6651: Build Couchbase Server images on Docker Hardened Images](https://github.com/couchbase/docker/pull/258)
-- **[duxlabs-dev/dux-plugins](https://github.com/duxlabs-dev/dux-plugins)** ⭐ 101
+- **[duxlabs-dev/dux-plugins](https://github.com/duxlabs-dev/dux-plugins)** ⭐ 102
   - 🟣 merged · [notepad-module: fix preview never rendering (pass chroma input as args)](https://github.com/duxlabs-dev/dux-plugins/pull/106)
 - **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** ⭐ 1.2k
   - 🟣 merged · [Add universalMods (Development & Workflow)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/719)
-- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 179.4k
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 181.7k
   - 🟣 merged · [fix(integrations): don't read a slow gh/glab auth check as signed out, and re-ask on reopen](https://github.com/stablyai/orca/pull/58296)
 - **[XiaoxinHe/Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM)** ⭐ 2.5k
   - 🟣 merged · [Update README.md](https://github.com/XiaoxinHe/Awesome-Graph-LLM/pull/17)
